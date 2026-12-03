@@ -1,0 +1,1286 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>邮轮上父子交换_亲子关系影像记录_家庭成长视频平台</title>
+<meta name="description" content="邮轮上父子交换官网，专注亲子关系与家庭成长的原创高清视频内容平台，用真实记录与专业访谈呈现父子相处的温暖力量。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d3b4f'/%3E%3Cpath d='M10 40h44l-6 12H16z' fill='%23f2a65a'/%3E%3Crect x='26' y='16' width='4' height='22' fill='%23e8f4f8'/%3E%3Cpath d='M30 18l12 9-12 3z' fill='%23f2a65a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d3b4f;
+  --ink-2:#155a72;
+  --sea:#e8f4f8;
+  --gold:#f2a65a;
+  --gold-d:#d9832f;
+  --paper:#ffffff;
+  --soft:#f4f8fa;
+  --line:#d7e5ec;
+  --text:#22333b;
+  --muted:#5d7480;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,59,79,.10);
+  --shadow-sm:0 4px 14px rgba(13,59,79,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:118px}
+
+/* ===== S1 公告条 + 页头 吸顶 ===== */
+.sticky-head{position:sticky;top:0;z-index:80}
+.announce{
+  background:linear-gradient(90deg,var(--ink) 0%,var(--ink-2) 100%);
+  color:#eaf6fa;font-size:13.5px;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;overflow:hidden}
+.announce .tag{
+  flex:none;background:var(--gold);color:#3a2205;font-weight:700;
+  padding:2px 9px;border-radius:99px;font-size:12px;letter-spacing:.5px;
+}
+.announce .txt{
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;
+}
+.announce .txt b{color:#ffd9a8;font-weight:600}
+.announce .more{flex:none;color:#ffd9a8;font-size:12.5px;border-bottom:1px dashed rgba(255,217,168,.6)}
+header.site{
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(13,59,79,.05);
+}
+.nav-bar{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .logo{
+  width:42px;height:42px;border-radius:12px;flex:none;
+  background:radial-gradient(circle at 30% 25%,#1a7591,#0d3b4f 70%);
+  display:grid;place-items:center;
+}
+.brand .logo svg{width:24px;height:24px}
+.brand-name{line-height:1.2}
+.brand-name strong{display:block;font-size:17px;letter-spacing:.5px;color:var(--ink)}
+.brand-name span{font-size:11px;color:var(--muted);letter-spacing:2px}
+nav.mainnav{display:flex;gap:4px;margin-left:8px;flex:1;flex-wrap:wrap}
+nav.mainnav a{
+  padding:7px 13px;border-radius:99px;font-size:14.5px;color:#2f4a56;font-weight:500;
+  transition:.2s;
+}
+nav.mainnav a:hover,nav.mainnav a.active{background:var(--sea);color:var(--ink)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:196px;padding:8px 36px 8px 13px;border:1px solid var(--line);border-radius:99px;
+  font-size:13.5px;background:var(--soft);outline:none;transition:.2s;color:var(--text);
+}
+.search-box input:focus{border-color:var(--ink-2);background:#fff;width:230px;box-shadow:0 0 0 3px rgba(21,90,114,.10)}
+.search-box button{
+  position:absolute;right:4px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  background:var(--ink);color:#fff;font-size:13px;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:99px;
+  font-size:14px;font-weight:600;transition:.2s;border:1px solid transparent;white-space:nowrap;
+}
+.btn-primary{background:var(--gold);color:#3a2205;box-shadow:0 4px 12px rgba(242,166,90,.4)}
+.btn-primary:hover{background:var(--gold-d);color:#fff;transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--ink-2);background:var(--sea)}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:18px}
+.search-tip{font-size:12.5px;color:var(--gold-d);margin-left:2px;min-height:18px;display:none;padding:4px 2px}
+
+/* ===== 首屏：全幅主视觉背景与浮动文字 ===== */
+.hero{
+  position:relative;min-height:600px;display:flex;align-items:center;
+  background:var(--ink);overflow:hidden;isolation:isolate;
+}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg svg{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(9,45,60,.90) 0%,rgba(9,45,60,.72) 42%,rgba(9,45,60,.30) 72%,rgba(9,45,60,.55) 100%);
+}
+.hero .wrap{position:relative;z-index:2;padding:64px 0 76px;color:#fff}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;padding:6px 15px;border-radius:99px;
+  background:rgba(242,166,90,.18);border:1px solid rgba(242,166,90,.55);color:#ffd9a8;
+  font-size:13px;letter-spacing:1px;margin-bottom:20px;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{
+  font-size:clamp(34px,5.1vw,60px);line-height:1.16;font-weight:800;letter-spacing:1px;
+  max-width:16em;text-shadow:0 4px 24px rgba(0,0,0,.3);
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{
+  margin-top:20px;max-width:620px;font-size:clamp(15px,1.5vw,17px);color:#d8eaf1;line-height:1.85;
+}
+.hero .intro{
+  margin-top:14px;max-width:640px;font-size:14px;color:#b9d4de;line-height:1.85;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  margin-top:32px;max-width:620px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:14px 16px;backdrop-filter:blur(4px);
+}
+.hero-stats b{display:block;font-size:26px;color:#fff;letter-spacing:.5px;line-height:1.2}
+.hero-stats b span{font-size:13px;color:var(--gold);margin-left:2px;font-weight:600}
+.hero-stats small{font-size:12.5px;color:#a9c9d5;display:block;margin-top:4px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-actions .btn{padding:12px 26px;font-size:15px}
+.hero-actions .btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.35);color:#fff}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.2);border-color:#fff}
+
+/* ===== 通用板块标题 ===== */
+.sec{padding:66px 0}
+.sec.soft{background:var(--soft)}
+.sec-head{margin-bottom:34px;max-width:760px}
+.sec-kicker{
+  font-size:12.5px;letter-spacing:3px;color:var(--gold-d);font-weight:700;text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;margin-bottom:10px;
+}
+.sec-kicker::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block}
+.sec-head h2{font-size:clamp(23px,2.7vw,30px);color:var(--ink);line-height:1.35;letter-spacing:.5px}
+.sec-head p{margin-top:10px;color:var(--muted);font-size:14.5px}
+h3{line-height:1.45}
+
+/* ===== S3 视频内容：两列图文卡片 ===== */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.vcard{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:.28s;display:flex;flex-direction:column;
+}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd9e4}
+.vthumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--sea)}
+.vthumb svg{width:100%;height:100%;object-fit:cover}
+.vthumb .play{
+  position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:.25s;
+  background:rgba(9,45,60,.32);
+}
+.vcard:hover .play{opacity:1}
+.vthumb .play b{
+  width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--ink);
+  display:grid;place-items:center;font-size:18px;padding-left:3px;
+}
+.vbody{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;min-width:0}
+.vbody h3{font-size:17.5px;color:var(--ink);margin-bottom:8px}
+.vbody h3 a:hover{color:var(--gold-d)}
+.vbody .desc{font-size:13.5px;color:var(--muted);flex:1;min-width:0}
+.vmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{
+  font-size:11.5px;padding:2px 9px;border-radius:99px;background:var(--sea);color:var(--ink-2);
+  border:1px solid #cfe4ec;white-space:nowrap;
+}
+.vfoot{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);
+}
+.author-min{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#3f5b67;min-width:0}
+.ava{
+  width:28px;height:28px;border-radius:50%;display:grid;place-items:center;flex:none;
+  color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.5px;
+}
+.acts{display:flex;gap:4px}
+.acts button{
+  font-size:12.5px;color:var(--muted);padding:4px 9px;border-radius:99px;transition:.18s;
+  display:inline-flex;align-items:center;gap:4px;
+}
+.acts button:hover{background:var(--sea);color:var(--ink)}
+.acts button.on{color:var(--gold-d);font-weight:600}
+.acts button.on .ic{transform:scale(1.1)}
+.stat-num{font-variant-numeric:tabular-nums}
+
+/* 文字视频列表 */
+.vlist{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.vrow{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);transition:.2s}
+.vrow:last-child{border-bottom:none}
+.vrow:hover{background:var(--soft)}
+.vrow .num{font-size:22px;font-weight:800;color:#bcd4de;text-align:center;letter-spacing:-.5px}
+.vrow .num.top{color:var(--gold)}
+.vrow h4{font-size:15.5px;color:var(--ink);margin-bottom:4px}
+.vrow p{font-size:13px;color:var(--muted)}
+.vrow .rside{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:12px;color:var(--muted);white-space:nowrap}
+
+/* ===== 品牌解析（长文） ===== */
+.analysis{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:start}
+.article-block p{font-size:14.8px;color:#3c515b;margin-bottom:14px;line-height:1.95}
+.article-block h3{font-size:18px;color:var(--ink);margin:26px 0 10px;padding-left:12px;border-left:3px solid var(--gold)}
+.article-block strong{color:var(--ink-2)}
+.side-card{
+  background:linear-gradient(160deg,#fdf6ed,#f4f8fa);border:1px solid #ecdfce;border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow-sm);
+}
+.side-card h3{font-size:16px;color:var(--ink);margin-bottom:12px}
+.side-card ul li{display:flex;gap:10px;font-size:13.5px;color:#4a6371;padding:9px 0;border-bottom:1px dashed #e3dfd4}
+.side-card ul li:last-child{border-bottom:none}
+.side-card ul li b{color:var(--gold-d);flex:none;width:20px}
+
+/* ===== 专题/企划 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:22px;
+  box-shadow:var(--shadow-sm);transition:.25s;display:flex;flex-direction:column;min-width:0;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd9e4}
+.topic .badge{font-size:11.5px;color:#fff;background:var(--ink-2);padding:2px 10px;border-radius:99px;align-self:flex-start;margin-bottom:12px}
+.topic .badge.live{background:#2f8f6b}
+.topic h3{font-size:17px;color:var(--ink);margin-bottom:8px}
+.topic > p{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.topic ol{list-style:none;display:flex;flex-direction:column;gap:10px;flex:1}
+.topic ol li{font-size:13.5px;color:#3c515b;padding-left:24px;position:relative;line-height:1.6}
+.topic ol li::before{
+  content:attr(data-i);position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:6px;
+  background:var(--sea);color:var(--ink-2);font-size:11px;font-weight:700;display:grid;place-items:center;
+}
+.topic .tfoot{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted)}
+
+/* ===== 创作者：双列简介 ===== */
+.creator-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.creator{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:20px;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);transition:.25s;min-width:0;
+}
+.creator:hover{border-color:#bfd9e4;box-shadow:var(--shadow);transform:translateY(-3px)}
+.creator .ava{width:64px;height:64px;font-size:22px;border-radius:18px}
+.creator h3{font-size:16.5px;color:var(--ink);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.creator h3 span{font-size:11px;font-weight:500;color:var(--gold-d);background:#fdf1e4;border:1px solid #f4dcc2;padding:1px 8px;border-radius:99px}
+.creator .field{font-size:12.5px;color:var(--ink-2);margin:5px 0 8px}
+.creator .bio{font-size:13.2px;color:var(--muted);line-height:1.7}
+.creator .nums{display:flex;gap:16px;margin-top:10px;font-size:12.5px;color:#3f5b67}
+.creator .nums b{color:var(--ink);font-size:14px}
+.creator .more-btn{margin-top:10px;font-size:12.5px;color:var(--ink-2);border-bottom:1px dashed #bcd4de;padding:0}
+
+/* ===== 图文索引 ===== */
+.index-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.idx{
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.24s;
+  display:flex;flex-direction:column;min-width:0;
+}
+.idx:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.idx .ithumb{aspect-ratio:4/3;background:var(--sea)}
+.idx .ithumb svg{width:100%;height:100%;object-fit:cover}
+.idx .ibody{padding:14px 15px 16px}
+.idx .ibody h3{font-size:14.5px;color:var(--ink);line-height:1.5}
+.idx .ibody p{font-size:12.5px;color:var(--muted);margin-top:6px}
+.idx .ibody .chip{margin-top:10px;display:inline-block}
+
+/* ===== 评价：双列短评 ===== */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;
+  padding:18px 20px;box-shadow:var(--shadow-sm);min-width:0;
+}
+.review p{font-size:13.8px;color:#3c515b;line-height:1.8}
+.review .who{display:flex;align-items:center;gap:9px;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.review .who .ava{width:26px;height:26px;font-size:11.5px}
+.review .stars{color:var(--gold);font-size:12px;letter-spacing:1px}
+.score-bar{display:flex;flex-wrap:wrap;gap:22px;align-items:center;background:var(--ink);color:#fff;padding:22px 26px;border-radius:var(--radius);margin-bottom:22px;box-shadow:var(--shadow)}
+.score-bar b{font-size:40px;line-height:1;color:var(--gold);font-weight:800}
+.score-bar small{font-size:13px;color:#b9d4de;display:block}
+.score-bar .cols{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:#d8eaf1}
+.score-bar .cols span b{font-size:16px;color:#fff;display:block}
+
+/* ===== 动态 & FAQ ===== */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start}
+.news-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.news{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.news:last-child{border-bottom:none}
+.news time{font-size:12px;color:var(--ink-2);background:var(--sea);border-radius:8px;padding:3px 8px;height:fit-content;white-space:nowrap}
+.news h3{font-size:14.5px;color:var(--ink);margin-bottom:4px}
+.news p{font-size:13px;color:var(--muted)}
+details.faq{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:10px;overflow:hidden}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:14px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:19px;color:var(--gold-d);font-weight:400;transition:.2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{padding:0 18px 16px;font-size:13.5px;color:var(--muted);line-height:1.8}
+
+/* ===== 投稿 CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink) 0%,#1a6480 55%,#2c7d97 100%);
+  color:#fff;border-radius:22px;padding:44px 40px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:center;
+}
+.cta-band h2{font-size:clamp(21px,2.6vw,27px);color:#fff;margin-bottom:10px}
+.cta-band p{font-size:14px;color:#c9e2ea;max-width:52em}
+.cta-band .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer.site{
+  background:var(--ink);color:#c4dae3;padding:56px 0 0;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:34px;padding-bottom:38px}
+.foot-brand .brand-name strong{color:#fff}
+.foot-brand p{font-size:13px;color:#9cbccb;margin-top:14px;max-width:34em;line-height:1.8}
+.foot-col h3{font-size:14px;color:#fff;margin-bottom:14px;letter-spacing:.5px}
+.foot-col a{display:block;font-size:13px;color:#9cbccb;padding:5px 0;transition:.2s}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.10);padding:18px 0 24px;
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;font-size:12.5px;color:#86a6b6;
+}
+.foot-bottom .links{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ===== 回到顶部 & Toast & 弹窗 ===== */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;font-size:18px;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--ink-2);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);z-index:120;
+  background:rgba(13,59,79,.95);color:#fff;padding:11px 22px;border-radius:99px;font-size:13.5px;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,45,60,.55);z-index:110;display:none;
+  align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;width:min(520px,100%);max-height:86vh;overflow:auto;
+  padding:28px 30px;box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:19px;color:var(--ink);margin-bottom:6px}
+.modal .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.modal .field-row{margin-bottom:14px}
+.modal label{display:block;font-size:13px;color:#3f5b67;margin-bottom:6px;font-weight:600}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:10px 13px;border:1px solid var(--line);border-radius:10px;font-size:14px;
+  font-family:inherit;outline:none;background:var(--soft);transition:.2s;color:var(--text);
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--ink-2);background:#fff;box-shadow:0 0 0 3px rgba(21,90,114,.10)}
+.modal textarea{resize:vertical;min-height:88px}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+.modal-close{position:absolute;top:14px;right:16px;font-size:20px;color:var(--muted)}
+.modal-holder{position:relative}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-row button{border:1px solid var(--line);border-radius:10px;padding:9px 16px;font-size:13.5px;background:#fff}
+.share-row button:hover{background:var(--sea);border-color:var(--ink-2)}
+
+/* ===== 响应式 ===== */
+@media(max-width:1024px){
+  .analysis{grid-template-columns:minmax(0,1fr)}
+  .index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:820px){
+  nav.mainnav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:10px 4vw 16px;gap:2px;display:none;box-shadow:var(--shadow);
+  }
+  nav.mainnav.open{display:flex}
+  nav.mainnav a{padding:11px 14px;border-radius:10px}
+  .nav-bar{flex-wrap:wrap;position:relative}
+  .burger{display:grid;place-items:center;margin-left:auto}
+  .head-tools{order:3;width:100%;justify-content:space-between;padding-bottom:8px}
+  .search-box input,.search-box input:focus{width:100%}
+  .search-box{flex:1}
+  .hero{min-height:auto}
+  .video-grid,.creator-grid,.review-grid,.two-col{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .hero-stats b{font-size:21px}
+  .vrow{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+  .vrow .num{display:none}
+  .sec{padding:48px 0}
+  .cta-band{padding:30px 24px}
+  .announce .more{display:none}
+}
+@media(max-width:520px){
+  .index-grid{grid-template-columns:minmax(0,1fr)}
+  .topic-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .brand-name span{display:none}
+  .hero-actions .btn{flex:1;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="sticky-head">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="txt">《父子交换·海上七日》第二季 12 月 5 日上线；<b>「甲板夜谈」</b>直播预约开启，新增 3 位家庭创作者入驻；「我的父子一刻」影像征集通道开放投稿。</span>
+      <a class="more" href="#cta">查看详情</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#top">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 15h18l-2.4 5H5.4z" fill="#f2a65a"/><rect x="9.6" y="4" width="1.8" height="9" fill="#e8f4f8"/><path d="M11.4 5.2l4.6 3.4-4.6 1.2z" fill="#f2a65a"/></svg>
+        </span>
+        <span class="brand-name"><strong>海上父子</strong><span>SEA &amp; SON</span></span>
+      </a>
+      <nav class="mainnav" id="mainnav">
+        <a href="#top" class="active">首页</a>
+        <a href="#videos">视频</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索父子影像、专题、创作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn" aria-label="搜索">⌕</button>
+        </div>
+        <a class="btn btn-primary" href="#cta">投稿入口</a>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-tip" id="searchTip"></div></div>
+  </header>
+</div>
+
+<!-- S2 首屏：全幅主视觉背景与浮动文字 -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0a2f40"/><stop offset="55%" stop-color="#12556c"/><stop offset="100%" stop-color="#1b7990"/>
+        </linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0f4a60"/><stop offset="100%" stop-color="#072937"/>
+        </linearGradient>
+        <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f7c98b"/><stop offset="100%" stop-color="#e58a3c"/>
+        </linearGradient>
+      </defs>
+      <rect width="1600" height="520" fill="url(#sky)"/>
+      <rect y="440" width="1600" height="460" fill="url(#sea)"/>
+      <circle cx="1210" cy="300" r="86" fill="url(#sun)" opacity=".85"/>
+      <circle cx="1210" cy="300" r="150" fill="#f2a65a" opacity=".12"/>
+      <!-- 云 -->
+      <ellipse cx="300" cy="170" rx="150" ry="26" fill="#7fb6c8" opacity=".25"/>
+      <ellipse cx="470" cy="205" rx="110" ry="18" fill="#7fb6c8" opacity=".18"/>
+      <ellipse cx="900" cy="140" rx="180" ry="22" fill="#9ecbda" opacity=".20"/>
+      <!-- 海浪 -->
+      <path d="M0 540c160-26 280 18 440 4s320-40 500-20 380 34 660-14v60H0z" fill="#2e8ba3" opacity=".45"/>
+      <path d="M0 610c180-30 320 22 500 0s340-44 540-16 380 26 560-20v70H0z" fill="#1c6a82" opacity=".55"/>
+      <!-- 邮轮 -->
+      <g transform="translate(880 330)">
+        <path d="M0 210h700l-58 78H62z" fill="#e9f4f8"/>
+        <rect x="60" y="120" width="580" height="92" rx="8" fill="#f4fafc"/>
+        <rect x="120" y="60" width="130" height="62" rx="6" fill="#eaf5f9"/>
+        <rect x="280" y="36" width="180" height="86" rx="6" fill="#f6fbfd"/>
+        <rect x="490" y="76" width="110" height="46" rx="6" fill="#eaf5f9"/>
+        <rect x="150" y="140" width="34" height="26" fill="#2e8ba3" opacity=".55"/>
+        <rect x="200" y="140" width="34" height="26" fill="#2e8ba3" opacity=".55"/>
+        <rect x="250" y="140" width="34" height="26" fill="#2e8ba3" opacity=".55"/>
+        <rect x="316" y="140" width="34" height="26" fill="#2e8ba3" opacity=".55"/>
+        <rect x="366" y="140" width="34" height="26" fill="#2e8ba3" opacity=".55"/>
+        <rect x="416" y="140" width="34" height="26" fill="#2e8ba3" opacity=".55"/>
+        <rect x="510" y="140" width="30" height="24" fill="#2e8ba3" opacity=".55"/>
+        <rect x="272" y="0" width="8" height="40" fill="#f2a65a"/>
+        <path d="M280 4l44 12-44 12z" fill="#f2a65a"/>
+        <circle cx="330" cy="42" r="4" fill="#ffd9a8"/>
+      </g>
+      <!-- 父与子剪影 -->
+      <g fill="#06212c" opacity=".92">
+        <circle cx="330" cy="590" r="17"/>
+        <path d="M312 610h36l6 74h-14l-6 78h-14l-3-78h-4l-3 78h-14l-4-78h-2l-6 74h-12z"/>
+        <circle cx="386" cy="632" r="12"/>
+        <path d="M373 646h26l4 52h-10l-4 58h-10l-2-58h-2l-2 58h-10l-3-58-4-52z"/>
+      </g>
+      <g stroke="#06212c" stroke-width="6" opacity=".85" fill="none">
+        <path d="M346 640c12-6 18-4 26 0"/>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap">
+    <span class="hero-tag"><i></i> 亲子影像官方网站 · 真实记录持续运营</span>
+    <h1>邮轮上<em>父子交换</em>，让陪伴在海上重新发生</h1>
+    <p class="lead">我们是专注亲子关系与家庭成长的原创高清视频品牌，用镜头记录父子在邮轮七日里交换角色、交换视角、交换沉默的真实过程，把温暖的成长力量交给每一个家庭。</p>
+    <p class="intro">作为行业内持续深耕亲子影像的企业，平台汇聚家庭创作者、心理咨询师与纪录片团队，以专业制作与社区共创，构建值得信赖的内容生态。官网提供正版精品内容、专题企划与投稿报名入口，让每一次出海都有故事可留。</p>
+    <div class="hero-stats">
+      <div><b>1260<span>+</span></b><small>原创高清视频作品</small></div>
+      <div><b>860<span>万</span></b><small>全平台累计播放</small></div>
+      <div><b>4.9<span>/5</span></b><small>社区口碑评分</small></div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#videos">观看正片</a>
+      <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+      <a class="btn btn-ghost" href="#cta">报名征集</a>
+    </div>
+  </div>
+</section>
+
+<!-- S3 视频内容主入口 -->
+<section class="sec" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">精品内容 · 高清首发</div>
+      <h2>邮轮上父子交换：本周焦点影像</h2>
+      <p>从登船第一天的生疏，到第七天的并肩看海，我们把父子交换的每个关键时刻剪成可回看的内容。以下两组为重点专题，其余以文字索引呈现，方便快速浏览。</p>
+    </div>
+    <div class="video-grid">
+      <article class="vcard">
+        <div class="vthumb">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="父子在邮轮甲板上交换行李与对话的场景插画">
+            <rect width="640" height="360" fill="#dceef5"/>
+            <rect y="230" width="640" height="130" fill="#0f4a60"/>
+            <path d="M0 250c110-18 200 12 320 2s220-24 320-6v40H0z" fill="#1c6a82" opacity=".6"/>
+            <rect x="60" y="120" width="520" height="18" rx="9" fill="#f2a65a" opacity=".85"/>
+            <g fill="#0d3b4f">
+              <circle cx="250" cy="150" r="18"/><path d="M234 170h32l4 60h-10l-5 30h-10l-2-30h-2l-2 30h-10z"/>
+              <circle cx="400" cy="164" r="13"/><path d="M388 178h24l3 46h-8l-3 24h-8l-2-24h-2l-2 24h-8z"/>
+            </g>
+            <path d="M268 190c30 12 60 12 88-4" stroke="#0d3b4f" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <rect x="470" y="60" width="80" height="52" rx="8" fill="#fff" opacity=".9"/>
+            <text x="510" y="92" text-anchor="middle" font-size="20" fill="#0d3b4f" font-family="sans-serif">DAY 1</text>
+          </svg>
+          <div class="play"><b>▶</b></div>
+        </div>
+        <div class="vbody">
+          <h3><a href="#topics">《交换行李》第一集：爸爸学收我的行李箱</a></h3>
+          <p class="desc">登船前 24 小时，父子互换行李整理权。爸爸第一次面对儿子的收纳逻辑，从质疑到服气，全程实录不设剧本。</p>
+          <div class="vmeta"><span class="chip">创作幕后</span><span class="chip">日常记录</span><span class="chip">海上七日</span></div>
+          <div class="vfoot">
+            <div class="author-min"><span class="ava" style="background:#1a7591">海</span>海风父子档</div>
+            <div class="acts">
+              <button class="like" data-count="1862">♥ <span class="stat-num">1862</span></button>
+              <button class="fav">☆ 收藏</button>
+              <button class="share">↗ 分享</button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="vcard">
+        <div class="vthumb">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="父子在邮轮夜航甲板灯光下对坐交谈的画面">
+            <rect width="640" height="360" fill="#0a2a3a"/>
+            <circle cx="520" cy="80" r="42" fill="#f2a65a" opacity=".55"/>
+            <circle cx="520" cy="80" r="16" fill="#ffd9a8"/>
+            <g stroke="#1f6a82" stroke-width="2" opacity=".7">
+              <path d="M0 210h640"/><path d="M0 250h640"/><path d="M0 290h640"/>
+            </g>
+            <rect x="0" y="300" width="640" height="60" fill="#08313f"/>
+            <g fill="#eaf5f9" opacity=".9">
+              <rect x="140" y="300" width="14" height="26" rx="3"/>
+              <rect x="486" y="300" width="14" height="26" rx="3"/>
+            </g>
+            <g fill="#041c26">
+              <circle cx="300" cy="230" r="16"/><path d="M286 248h28l5 56h-9l-4 24h-9l-2-24h-2l-2 24h-9z"/>
+              <circle cx="372" cy="248" r="11"/><path d="M362 261h20l3 40h-7l-3 18h-6l-2-18h-2l-2 18h-6z"/>
+            </g>
+            <path d="M316 268h34" stroke="#f2a65a" stroke-width="4" stroke-linecap="round"/>
+            <text x="320" y="120" text-anchor="middle" font-size="18" fill="#8fc4d6" font-family="sans-serif" letter-spacing="4">DECK TALK</text>
+          </svg>
+          <div class="play"><b>▶</b></div>
+        </div>
+        <div class="vbody">
+          <h3><a href="#topics">《甲板夜谈》第四集：儿子问我为什么总在看手机</a></h3>
+          <p class="desc">夜航甲板，交换手机使用权的父子第一次正面聊“陪伴”。没有配乐堆砌，只有海浪、风声和一段停顿了很久的回答。</p>
+          <div class="vmeta"><span class="chip">深度访谈</span><span class="chip">情感故事</span><span class="chip">夜航特辑</span></div>
+          <div class="vfoot">
+            <div class="author-min"><span class="ava" style="background:#c96a2c">舟</span>舟上放映室</div>
+            <div class="acts">
+              <button class="like" data-count="2431">♥ <span class="stat-num">2431</span></button>
+              <button class="fav">☆ 收藏</button>
+              <button class="share">↗ 分享</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div style="height:26px"></div>
+
+    <div class="vlist">
+      <div class="vrow">
+        <div class="num top">01</div>
+        <div><h4>《交换晚餐》第三集：儿子点菜，爸爸只负责吃完</h4><p>味觉的让渡比想象中难。父子在自助餐厅完成一次小型“权力交接”。</p></div>
+        <div class="rside"><span>美食烹饪 · 12:04</span><span>播放 8.6万 · 收藏 3120</span></div>
+      </div>
+      <div class="vrow">
+        <div class="num top">02</div>
+        <div><h4>《职责互换》第五集：让十岁的孩子规划一整天岸上行程</h4><p>预算、路线、时间全部交给孩子，爸爸只做跟随者，全程记录两次走错路的后果。</p></div>
+        <div class="rside"><span>城市探索 · 15:38</span><span>播放 7.2万 · 收藏 2884</span></div>
+      </div>
+      <div class="vrow">
+        <div class="num">03</div>
+        <div><h4>《父子交换》拍摄手记：我们如何在摇晃的船上收音</h4><p>创作幕后拆解：三支麦克风的取舍、甲板风噪处理与跟拍镜头的稳定方案。</p></div>
+        <div class="rside"><span>创作幕后 · 09:12</span><span>播放 4.1万 · 收藏 1962</span></div>
+      </div>
+      <div class="vrow">
+        <div class="num">04</div>
+        <div><h4>《海上七日》第七集：回港那天，谁先开口说下次还来</h4><p>七个日夜之后，父子各自写下三句话封进信封，约定明年同一天拆开。</p></div>
+        <div class="rside"><span>治愈影像 · 11:46</span><span>播放 6.7万 · 收藏 3418</span></div>
+      </div>
+      <div class="vrow">
+        <div class="num">05</div>
+        <div><h4>《交换提问》番外：二十个父子问题，答不上来就跳过</h4><p>轻量互动特辑，适合全家一起看、一起玩，也是社区投稿使用率最高的模板。</p></div>
+        <div class="rside"><span>兴趣同好 · 07:55</span><span>播放 5.3万 · 收藏 4201</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 关键词解析：品牌故事与深度解析 -->
+<section class="sec soft" id="analysis">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">品牌故事 · 深度解析</div>
+      <h2>为什么要在邮轮上做父子交换</h2>
+      <p>这不是一档关于旅行目的地的节目，而是一次关于家庭关系的实验。以下从项目缘起、拍摄方法与社区影响三个层面，完整解释“邮轮上父子交换”的含义。</p>
+    </div>
+    <div class="analysis">
+      <div class="article-block">
+        <p>“邮轮上父子交换”是本品牌自 2023 年启动的原创亲子影像企划。它的核心设定非常具体：在一段约七天的海上航程里，父子双方交换彼此日常承担的角色——爸爸负责记录、倾听、被安排；孩子负责决策、组织、表达需求。邮轮恰好提供了理想的封闭场景：没有通勤、没有作业班、没有临时会议，空间有限而时间连续，所有被日常遮蔽的相处细节都会浮现出来。</p>
+
+        <h3>一、项目缘起：一次迟到十年的对话</h3>
+        <p>企划最初来自主创团队的一次真实经历。一位导演带儿子参加短途邮轮旅行，原本只想拍点风景素材，却在第三个夜晚被孩子问了一句“你平时是不是不太想听我说话”。那句话没有被剪掉，后来成为第一季的先导片。团队意识到，<strong>父子之间的问题往往不是不爱，而是缺少一段不被打断的时间</strong>。邮轮上的父子交换，就是把这段时间人为地制造出来，并用专业影像记录它的发生过程。</p>
+        <p>因此我们坚持一个原则：不设计冲突，不安排台词，不为了节奏牺牲真实。创作者只在关键节点给出任务卡，例如交换行李整理权、交换一日行程规划权、交换手机使用权，其余全部交给父子自己完成。观众看到的沉默、尴尬、和解与笑场，都是他们自己的。</p>
+
+        <h3>二、拍摄方法：在有限空间里做克制的记录</h3>
+        <p>邮轮环境对拍摄并不友好：甲板风噪大、舱内光线偏暖偏暗、公共区域人流密集。我们的制作团队为此形成了一套固定流程。收音上采用领夹麦加指向麦双轨备份，甲板段落全部加防风毛套；机位上坚持双机跟拍加一台固定机位，避免为了画面效果打断真实交流；剪辑上保留必要的停顿与空白，不叠加煽情配乐，让海浪和脚步声成为主要环境声。</p>
+        <p>在内容尺度上，平台设有明确的伦理规范：涉及未成年人情绪激烈段落时，必须取得监护人书面同意；孩子明确表示不愿播出的片段一律删除；所有成片在发布前由家长与孩子共同确认。这也是我们作为企业最看重的社会责任部分——<strong>真实不等于无边界，记录必须建立在尊重之上</strong>。</p>
+
+        <h3>三、社区影响：从一个家庭扩散到一群家庭</h3>
+        <p>第一季上线后，社区里出现了大量自发投稿。有父子在本地游船上复刻交换任务，有母女把设定改成“交换一天家务”，也有在外地工作的父亲用视频通话完成远程交换。平台把这些投稿整理成「我的父子一刻」专题，并为优质内容提供剪辑指导与流量支持，形成持续运营的内容生态。</p>
+        <p>截至目前，企划相关内容累计播放超过 860 万次，收到家庭投稿 1.7 万余条，其中 320 余条被选入官方精品内容序列。观众的反馈也推动我们不断修正表达方式：减少旁白解释，增加父子原声；减少“教育意义”的总结，把判断留给每个家庭自己。这正是品牌所理解的“陪伴”——不是给出标准答案，而是让更多人愿意开口。</p>
+        <p>2026 年冬季，第二季将航线扩展到三条，新增夜间航行段落与家庭共创环节。我们会继续用专业、正版、高清的制作标准，做值得信赖的亲子影像内容，也欢迎更多家庭通过官网报名入口加入这场缓慢而真实的交换。</p>
+      </div>
+      <aside class="side-card">
+        <h3>企划关键信息</h3>
+        <ul>
+          <li><b>01</b> 项目形态：原创纪实视频 + 社区共创专题</li>
+          <li><b>02</b> 拍摄周期：每季 7 天海上航程，双机跟拍</li>
+          <li><b>03</b> 核心任务：行李交换、行程交换、手机交换、晚餐交换</li>
+          <li><b>04</b> 发布标准：家长与孩子共同确认后上线</li>
+          <li><b>05</b> 社区数据：投稿 1.7 万条，入选 320 余条</li>
+          <li><b>06</b> 更新节奏：每周三、周六 20:00 官方发布</li>
+        </ul>
+        <div style="margin-top:18px">
+          <a class="btn btn-primary" href="#cta" style="width:100%;justify-content:center">获取征集攻略</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="sec" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">专题企划 · 持续更新</div>
+      <h2>邮轮上父子交换的三条内容线</h2>
+      <p>专题以航线与主题交叉组织，每个专题包含完整内容条目，更新状态实时同步。欢迎在社区投票决定下一季优先拍摄哪一条线。</p>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="badge live">更新中 · 第 2 季</span>
+        <h3>海上七日·父子交换正片</h3>
+        <p>核心纪实线，完整记录七天内四次角色交换的全过程，包括失败与中断的部分。</p>
+        <ol>
+          <li data-i="1">交换行李：爸爸学收十岁孩子的行李箱</li>
+          <li data-i="2">交换行程：孩子规划一整天岸上路线</li>
+          <li data-i="3">交换手机：二十四小时互相保管设备</li>
+        </ol>
+        <div class="tfoot">已更新 7 集 · 共 12 集 · 每周三更新</div>
+      </article>
+      <article class="topic">
+        <span class="badge live">更新中 · 音频版</span>
+        <h3>甲板夜谈·父子对话摘录</h3>
+        <p>夜间航行的访谈线，去掉画面只保留声音，适合在通勤或睡前收听。</p>
+        <ol>
+          <li data-i="1">儿子问我为什么总在看手机</li>
+          <li data-i="2">爸爸第一次讲自己十六岁的夏天</li>
+          <li data-i="3">关于“以后想成为什么样的人”的沉默</li>
+        </ol>
+        <div class="tfoot">已更新 4 集 · 共 8 集 · 每周六更新</div>
+      </article>
+      <article class="topic">
+        <span class="badge">征集 · 报名开放</span>
+        <h3>我的父子一刻·社区共创</h3>
+        <p>面向所有家庭开放投稿，不限地域与设备，重点看真实细节而非拍摄技巧。</p>
+        <ol>
+          <li data-i="1">上传三分钟内的父子日常片段</li>
+          <li data-i="2">填写交换任务说明与拍摄感受</li>
+          <li data-i="3">入选内容获得官方剪辑支持与展映</li>
+        </ol>
+        <div class="tfoot">累计投稿 1.7 万条 · 本季截止 12 月 20 日</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵：双列简介 -->
+<section class="sec soft" id="creators">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">创作者 · 内容生态</div>
+      <h2>把镜头交给值得信赖的家庭创作者</h2>
+      <p>他们中有纪录片导演、心理咨询师，也有普通父母。每一位创作者都经过平台认证，内容原创、正版、高清，持续为社区提供可借鉴的相处方法。</p>
+    </div>
+    <div class="creator-grid">
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#1a7591,#0d3b4f)">海</div>
+        <div>
+          <h3>海风父子档 <span>官方认证</span></h3>
+          <div class="field">擅长领域：亲子纪实 · 海上旅行 · 日常记录</div>
+          <p class="bio">本名周海，纪录片摄影师，也是两个男孩的父亲。习惯用一镜到底记录真实反应，反对摆拍式亲子内容。代表作《交换行李》系列，主张“先陪伴，再拍摄”。</p>
+          <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>24.6万</b></span></div>
+          <button class="more-btn" data-author="海风父子档|纪录片摄影师，两个男孩的父亲。坚持一镜到底记录真实反应，代表作《交换行李》系列。主张先陪伴再拍摄，认为最好的父子影像往往发生在没有准备的时候。">查看创作者档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#e08a3c,#b45c17)">舟</div>
+        <div>
+          <h3>舟上放映室 <span>年度口碑</span></h3>
+          <div class="field">擅长领域：夜航访谈 · 情感故事 · 声音设计</div>
+          <p class="bio">由三位声音工作者组成的创作小组，专注把父子对话做成可聆听的内容。他们相信沉默也是一种表达，擅长在剪辑里保留空白，让听众自己走进那段对话。</p>
+          <div class="nums"><span>作品 <b>54</b></span><span>粉丝 <b>18.2万</b></span></div>
+          <button class="more-btn" data-author="舟上放映室|三位声音工作者组成的创作小组，专注父子对话音频化。相信沉默也是表达，擅长保留空白，让听众自己走进对话。">查看创作者档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#2f8f6b,#175a43)">林</div>
+        <div>
+          <h3>林老师讲家庭 <span>专业顾问</span></h3>
+          <div class="field">擅长领域：亲子沟通 · 家庭心理 · 知识科普</div>
+          <p class="bio">注册心理咨询师，从事家庭关系咨询十一年。她在平台开设“交换之后”栏目，用通俗语言解释父子冲突背后的心理机制，帮助家长把视频里的启发带回日常。</p>
+          <div class="nums"><span>作品 <b>112</b></span><span>粉丝 <b>31.5万</b></span></div>
+          <button class="more-btn" data-author="林老师讲家庭|注册心理咨询师，家庭关系咨询十一年。开设“交换之后”栏目，解释父子冲突背后的心理机制，帮助家长把启发带回日常。">查看创作者档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#6a7fb5,#3a4a7d)">小</div>
+        <div>
+          <h3>小满与爸爸 <span>新人推荐</span></h3>
+          <div class="field">擅长领域：日常记录 · 手作 DIY · 亲子厨房</div>
+          <p class="bio">十岁的小满是社区里最年轻的常驻创作者，负责出镜与选题，爸爸负责拍摄和后期。他们的内容没有脚本，多为周末厨房和阳台手工，被观众称为“最松弛的父子频道”。</p>
+          <div class="nums"><span>作品 <b>43</b></span><span>粉丝 <b>12.8万</b></span></div>
+          <button class="more-btn" data-author="小满与爸爸|十岁的小满是社区最年轻的常驻创作者，负责出镜与选题，爸爸负责拍摄后期。内容多为周末厨房与阳台手工，被称为最松弛的父子频道。">查看创作者档案 →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 图文索引 -->
+<section class="sec" id="index">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">图文索引 · 快速浏览</div>
+      <h2>邮轮上父子交换的实用攻略与观察</h2>
+      <p>不是每一篇都需要点开视频。这里用图文索引整理可复用的方法、可直接照做的清单，以及值得回看的幕后记录。</p>
+    </div>
+    <div class="index-grid">
+      <article class="idx">
+        <div class="ithumb">
+          <svg viewBox="0 0 320 240" role="img" aria-label="行李箱与收纳清单的插画">
+            <rect width="320" height="240" fill="#e8f4f8"/>
+            <rect x="70" y="80" width="120" height="94" rx="10" fill="#1a7591"/>
+            <rect x="98" y="62" width="64" height="20" rx="8" fill="#f2a65a"/>
+            <path d="M92 104h76M92 128h76" stroke="#e8f4f8" stroke-width="4" stroke-linecap="round"/>
+            <rect x="212" y="96" width="58" height="78" rx="6" fill="#fff" stroke="#cfe4ec"/>
+            <path d="M222 116h38M222 132h38M222 148h26" stroke="#8fb8c8" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="ibody">
+          <h3>交换行李前，先和孩子开一次十分钟家庭会议</h3>
+          <p>明确边界、约定退出机制，是让交换真正有效的第一步。</p>
+          <span class="chip">实用技巧</span>
+        </div>
+      </article>
+      <article class="idx">
+        <div class="ithumb">
+          <svg viewBox="0 0 320 240" role="img" aria-label="手机与二十四小时计时器的插画">
+            <rect width="320" height="240" fill="#fdf3e7"/>
+            <rect x="116" y="46" width="88" height="148" rx="14" fill="#0d3b4f"/>
+            <rect x="126" y="62" width="68" height="112" rx="6" fill="#8fc4d6"/>
+            <circle cx="160" cy="184" r="6" fill="#f2a65a"/>
+            <circle cx="240" cy="70" r="26" fill="#f2a65a" opacity=".9"/>
+            <path d="M240 56v14l10 7" stroke="#0d3b4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="ibody">
+          <h3>交换手机二十四小时：三条我们验证过的规则</h3>
+          <p>不查看隐私内容、紧急电话例外、结束后各自说一句感受。</p>
+          <span class="chip">经验分享</span>
+        </div>
+      </article>
+      <article class="idx">
+        <div class="ithumb">
+          <svg viewBox="0 0 320 240" role="img" aria-label="邮轮航线地图与标记的插画">
+            <rect width="320" height="240" fill="#e4f1f6"/>
+            <path d="M20 190c56-46 92-14 140-52s78-38 140-16" stroke="#1a7591" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+            <circle cx="64" cy="168" r="9" fill="#f2a65a"/>
+            <circle cx="164" cy="132" r="9" fill="#1a7591"/>
+            <circle cx="270" cy="118" r="9" fill="#2f8f6b"/>
+            <rect x="46" y="40" width="88" height="44" rx="8" fill="#fff" opacity=".9"/>
+            <path d="M58 58h64M58 72h44" stroke="#8fb8c8" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="ibody">
+          <h3>三条冬季航线怎么选：船型、靠港与亲子设施对照</h3>
+          <p>从拍摄便利度与家庭友好度出发的选船攻略。</p>
+          <span class="chip">旅行见闻</span>
+        </div>
+      </article>
+      <article class="idx">
+        <div class="ithumb">
+          <svg viewBox="0 0 320 240" role="img" aria-label="录音设备与声波曲线的插画">
+            <rect width="320" height="240" fill="#eef2f5"/>
+            <rect x="70" y="86" width="52" height="84" rx="26" fill="#3a4a7d"/>
+            <path d="M96 60v26" stroke="#3a4a7d" stroke-width="6" stroke-linecap="round"/>
+            <path d="M150 120h14l8-30 12 60 12-40 10 26 12-14h20" stroke="#2f8f6b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="196" y="60" width="76" height="10" rx="5" fill="#c7d6df"/>
+            <rect x="196" y="82" width="52" height="10" rx="5" fill="#c7d6df"/>
+          </svg>
+        </div>
+        <div class="ibody">
+          <h3>甲板风噪怎么办：一份低成本收音方案</h3>
+          <p>防风毛套、领夹位置与备份机的三点组合，实测有效。</p>
+          <span class="chip">创作幕后</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 用户评价：双列 + 评分摘要 -->
+<section class="sec soft" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">口碑 · 社区共建</div>
+      <h2>看过邮轮上父子交换的家庭怎么说</h2>
+      <p>以下评价来自站内完成观看与投稿的用户，包含不同角度与不同长度的反馈，我们不做删改。</p>
+    </div>
+    <div class="score-bar">
+      <div><b>4.9</b><small>综合口碑评分 / 5.0</small></div>
+      <div class="cols">
+        <span>真实感<b>4.9</b></span>
+        <span>制作水准<b>4.8</b></span>
+        <span>可借鉴性<b>4.9</b></span>
+        <span>社区氛围<b>4.9</b></span>
+      </div>
+    </div>
+    <div class="review-grid">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>看完《甲板夜谈》第四集，我给女儿发了条消息说对不起。这片子不急着教育谁，反而让人自己想明白一些事，很难得。</p>
+        <div class="who"><span class="ava" style="background:#1a7591">陈</span>陈先生 · 上海 · 观看 12 部</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>画面干净，收音真的很稳。作为一个拍视频的，我特地回看了甲板那段的处理方式，学到了怎么在不打扰的情况下记录真实对话。</p>
+        <div class="who"><span class="ava" style="background:#6a7fb5">摄</span>摄影老周 · 成都 · 创作者</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★☆</div>
+        <p>建议把交换任务卡做成可下载的 PDF，我们照着做了一次晚餐交换，孩子比想象中认真，但任务说明我们只能自己抄。</p>
+        <div class="who"><span class="ava" style="background:#2f8f6b">刘</span>刘女士 · 杭州 · 投稿 3 条</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>孩子看《交换行李》的时候一直笑，说爸爸肯定收不好。结果他自己收的时候也漏了充电器。我们俩谁也没赢，但这集成了家里的梗。</p>
+        <div class="who"><span class="ava" style="background:#e08a3c">邓</span>邓先生 · 广州 · 观看 8 部</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>平台审核流程比我想的严格，提交的片段有孩子情绪激动的部分，编辑专门联系我确认是否保留。这个细节让我愿意继续投稿。</p>
+        <div class="who"><span class="ava" style="background:#b45c17">安</span>安然妈妈 · 武汉 · 投稿 5 条</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★☆</div>
+        <p>内容质量稳定，就是希望能出完整的播放列表，现在按集看有点碎，回看的时候要翻半天。</p>
+        <div class="who"><span class="ava" style="background:#0d3b4f">Z</span>Zoe · 深圳 · 观看 20 部</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 企业动态 + FAQ -->
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">官方发布 · 企业动态</div>
+      <h2>品牌动态与本周内容更新</h2>
+      <p>官网同步发布企划进展、社区规则调整与创作者招募信息，确保每一条更新都可追溯。</p>
+    </div>
+    <div class="two-col">
+      <div>
+        <div class="news-list">
+          <div class="news">
+            <time>12-01</time>
+            <div><h3>第二季《海上七日》定档 12 月 5 日</h3><p>新增冬季航线与夜间航行段落，首集聚焦父子交换行李。</p></div>
+          </div>
+          <div class="news">
+            <time>11-26</time>
+            <div><h3>「我的父子一刻」征集通道开放</h3><p>新增任务说明下载与投稿模板，支持高清上传。</p></div>
+          </div>
+          <div class="news">
+            <time>11-18</time>
+            <div><h3>社区内容规范更新：未成年人保护条款细化</h3><p>明确监护人确认流程与片段删除机制。</p></div>
+          </div>
+          <div class="news">
+            <time>11-09</time>
+            <div><h3>三位家庭创作者完成官方认证</h3><p>认证创作者将获得剪辑支持与专题推荐位。</p></div>
+          </div>
+        </div>
+      </div>
+      <div id="faq">
+        <h3 style="font-size:18px;color:var(--ink);margin-bottom:14px">常见问题</h3>
+        <details class="faq">
+          <summary>“父子交换”具体要交换什么？</summary>
+          <p>核心是四类：行李整理权、一日行程规划权、手机使用权、晚餐点菜权。也可以根据家庭情况自定，重点在于让双方体验对方的日常决策。</p>
+        </details>
+        <details class="faq">
+          <summary>不在邮轮上，能参加吗？</summary>
+          <p>可以。邮轮只是推荐场景，社区征集接受任何场景的父子交换记录，包括居家、露营、城市短途。建议航程或时段不少于三天。</p>
+        </details>
+        <details class="faq">
+          <summary>投稿对设备有要求吗？</summary>
+          <p>没有硬性要求，手机竖屏拍摄也可以。我们更看重真实细节与完整表达，入选内容会提供官方剪辑支持与展映机会。</p>
+        </details>
+        <details class="faq">
+          <summary>孩子不想播出怎么办？</summary>
+          <p>以孩子意愿为准。所有内容在发布前需家长与孩子共同确认，孩子明确拒绝的片段一律删除，已发布内容也可申请下架。</p>
+        </details>
+        <details class="faq">
+          <summary>观看需要付费吗？</summary>
+          <p>官网精品内容免费观看，部分专题附有高清下载与幕后花絮，会员可获取完整素材包与任务卡模板。</p>
+        </details>
+        <details class="faq">
+          <summary>如何报名下一季拍摄？</summary>
+          <p>通过页面下方投稿入口提交家庭基本情况与一个想交换的场景，制作团队会在两周内联系初步入选家庭。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 投稿 CTA -->
+<section class="sec soft" id="cta">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你的父子一刻交给官方平台</h2>
+        <p>无论是一次邮轮旅行、一个周末厨房，还是一次没成功的沟通，都值得被认真记录。投稿入口长期开放，官方提供任务卡模板、剪辑建议与正版音乐授权，让你的影像被更多家庭看见。</p>
+      </div>
+      <div class="btns">
+        <button class="btn btn-primary" id="submitOpen">立即投稿</button>
+        <button class="btn btn-ghost" id="reportOpen">反馈建议</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 15h18l-2.4 5H5.4z" fill="#f2a65a"/><rect x="9.6" y="4" width="1.8" height="9" fill="#e8f4f8"/><path d="M11.4 5.2l4.6 3.4-4.6 1.2z" fill="#f2a65a"/></svg>
+          </span>
+          <span class="brand-name"><strong>海上父子</strong><span>SEA &amp; SON</span></span>
+        </div>
+        <p>海上父子官方网站 · 版权所有。专注亲子关系与家庭成长的原创视频品牌，以专业制作、真实记录与持续运营，陪伴每个家庭在邮轮上父子交换中找到自己的相处方式。</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容导航</h3>
+        <a href="#videos">本周焦点影像</a>
+        <a href="#topics">专题企划</a>
+        <a href="#analysis">品牌深度解析</a>
+        <a href="#index">实用攻略索引</a>
+      </div>
+      <div class="foot-col">
+        <h3>社区参与</h3>
+        <a href="#creators">创作者名录</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#cta">投稿与报名</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h3>官方信息</h3>
+        <a href="#news">企业动态</a>
+        <a href="#top">品牌介绍</a>
+        <a href="#cta">合作与反馈</a>
+        <a href="#top">回到首页</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海上父子官方网站 · 持续运营中 · 沪ICP备2026000000号-2</span>
+      <div class="links">
+        <span>用户至上 · 尊重真实</span>
+        <span>原创内容 未经授权禁止转载</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 通用弹窗：投稿 / 反馈 / 分享 / 作者档案 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal modal-holder" id="modalBox">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">标题</h3>
+    <p class="sub" id="modalSub">说明</p>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 搜索前端反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var searchMap = [
+    {k:['行李','收纳','交换'], tip:'找到 3 条相关内容：交换行李第一集、家庭会议攻略、任务卡模板。'},
+    {k:['夜谈','手机','对话','访谈'], tip:'找到 2 条相关内容：甲板夜谈第四集、交换手机二十四小时规则。'},
+    {k:['航线','船','旅行','选船'], tip:'找到 1 条相关内容：三条冬季航线怎么选。'},
+    {k:['收音','剪辑','拍摄','幕后'], tip:'找到 2 条相关内容：甲板风噪收音方案、拍摄手记。'},
+    {k:['投稿','报名','征集'], tip:'投稿入口长期开放，报名截止 12 月 20 日，可提交三分钟内片段。'},
+    {k:['创作者','作者'], tip:'当前收录 4 位认证创作者：海风父子档、舟上放映室、林老师讲家庭、小满与爸爸。'}
+  ];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchTip.style.display = 'none';
+      return;
+    }
+    var hit = null;
+    for(var i=0;i<searchMap.length;i++){
+      for(var j=0;j<searchMap[i].k.length;j++){
+        if(q.indexOf(searchMap[i].k[j]) > -1 || searchMap[i].k[j].indexOf(q) > -1){ hit = searchMap[i]; break; }
+      }
+      if(hit) break;
+    }
+    searchTip.style.display = 'block';
+    searchTip.textContent = hit ? hit.tip : '暂未找到「' + q + '」的直接结果，可尝试“交换”“夜谈”“航线”等关键词，或前往专题企划浏览。';
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value.trim()) searchTip.style.display='none'; });
+
+  /* 点赞 +1/-1 */
+  document.querySelectorAll('.acts .like').forEach(function(btn){
+    var span = btn.querySelector('.stat-num');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var n = liked ? base + 1 : base;
+      span.textContent = n;
+      btn.classList.toggle('on', liked);
+      toast(liked ? '已点赞本集内容' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.acts .fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏，可在个人主页查看' : '已取消收藏');
+    });
+  });
+
+  /* 弹窗工具 */
+  var mask = document.getElementById('modalMask');
+  var box = document.getElementById('modalBox');
+  var mTitle = document.getElementById('modalTitle');
+  var mSub = document.getElementById('modalSub');
+  var mContent = document.getElementById('modalContent');
+  function openModal(title, sub, html){
+    mTitle.textContent = title;
+    mSub.textContent = sub;
+    mContent.innerHTML = html;
+    mask.classList.add('open');
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接 + Toast */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg || '链接已复制'); }, function(){ toast('复制失败，请手动选择'); });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select(); document.execCommand('copy');
+        document.body.removeChild(ta); toast(okMsg || '链接已复制');
+      }catch(err){ toast('复制失败，请手动选择'); }
+    }
+  }
+
+  /* 分享弹窗 */
+  function shareDialog(title){
+    var html = '' +
+      '<div class="field-row"><label>分享内容</label><div>' + title + '</div></div>' +
+      '<div class="field-row"><label>分享到</label>' +
+        '<div class="share-row">' +
+          '<button type="button" data-share="微信">微信</button>' +
+          '<button type="button" data-share="微博">微博</button>' +
+          '<button type="button" data-share="QQ">QQ</button>' +
+          '<button type="button" data-share="复制链接">复制链接</button>' +
+        '</div>' +
+      '</div>' +
+      '<p style="font-size:12.5px;color:#5d7480">分享后好友可直接进入官方网站观看高清正片，内容版权归平台与创作者共同所有。</p>';
+    openModal('分享这部作品', '选择分享方式，把真实记录传递给更多家庭', html);
+    mContent.querySelectorAll('[data-share]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var way = b.getAttribute('data-share');
+        if(way === '复制链接'){ copyText('https://seaandson.example/watch', '链接已复制，可粘贴给好友'); }
+        else { toast('已生成' + way + '分享卡片，请前往对应应用粘贴'); }
+      });
+    });
+  }
+
+  document.querySelectorAll('.acts .share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.vcard');
+      var t = card ? card.querySelector('h3').textContent.trim() : '邮轮上父子交换';
+      shareDialog(t);
+    });
+  });
+
+  /* 作者信息弹窗 */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var data = (btn.getAttribute('data-author') || '').split('|');
+      var name = data[0] || '创作者';
+      var bio = data[1] || '';
+      var html = '<div class="field-row"><label>创作者档案</label><p style="font-size:14px;color:#3c515b;line-height:1.85">' + bio + '</p></div>' +
+        '<div class="field-row"><label>合作与作品</label><p style="font-size:13.5px;color:#5d7480">该创作者内容均为平台原创正版，支持高清观看与专题推荐。如需合作，请通过投稿入口留言。</p></div>' +
+        '<div class="modal-foot"><button class="btn btn-ghost" type="button" data-close>关闭</button><button class="btn btn-primary" type="button" data-follow>关注创作者</button></div>';
+      openModal(name, '官方认证创作者 · 内容持续更新', html);
+      mContent.querySelector('[data-close]').addEventListener('click', closeModal);
+      mContent.querySelector('[data-follow]').addEventListener('click', function(){
+        toast('已关注 ' + name + '，新作品上线将第一时间提醒');
+      });
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitHTML = '' +
+    '<div class="field-row"><label for="sName">家庭称呼</label><input id="sName" type="text" placeholder="如：陈先生与儿子小陈"></div>' +
+    '<div class="field-row"><label for="sScene">想交换的场景</label>' +
+      '<select id="sScene"><option>行李整理权</option><option>一日行程规划权</option><option>手机使用权</option><option>晚餐点菜权</option><option>自定义场景</option></select></div>' +
+    '<div class="field-row"><label for="sDesc">用三句话描述你们的父子一刻</label><textarea id="sDesc" placeholder="发生了什么、当时谁先开口、你希望留下什么"></textarea></div>' +
+    '<div class="modal-foot"><button class="btn btn-ghost" type="button" data-close>取消</button><button class="btn btn-primary" type="button" data-send>提交投稿</button></div>';
+  function openSubmit(){
+    openModal('投稿「我的父子一刻」', '官方征集长期开放，入选内容将获得剪辑支持与展映机会', submitHTML);
+    mContent.querySelector('[data-close]').addEventListener('click', closeModal);
+    mContent.querySelector('[data-send]').addEventListener('click', function(){
+      var name = (mContent.querySelector('#sName').value || '').trim();
+      var desc = (mContent.querySelector('#sDesc').value || '').trim();
+      if(!name || desc.length < 10){
+        toast('请填写家庭称呼，并用至少十个字描述你们的片段');
+        return;
+      }
+      closeModal();
+      toast('投稿已提交，官方将在两周内联系初步入选家庭');
+    });
+  }
+  document.getElementById('submitOpen').addEventListener('click', openSubmit);
+
+  /* 反馈弹窗 */
+  document.getElementById('reportOpen').addEventListener('click', function(){
+    var html = '' +
+      '<div class="field-row"><label for="rType">反馈类型</label>' +
+        '<select id="rType"><option>内容建议</option><option>播放问题</option><option>投稿咨询</option><option>版权与举报</option></select></div>' +
+      '<div class="field-row"><label for="rText">具体说明</label><textarea id="rText" placeholder="请描述你遇到的问题或建议"></textarea></div>' +
+      '<div class="modal-foot"><button class="btn btn-ghost" type="button" data-close>取消</button><button class="btn btn-primary" type="button" data-send>发送反馈</button></div>';
+    openModal('反馈建议', '我们重视每一条来自社区的声音，用户至上是平台的运营准则', html);
+    mContent.querySelector('[data-close]').addEventListener('click', closeModal);
+    mContent.querySelector('[data-send]').addEventListener('click', function(){
+      var txt = (mContent.querySelector('#rText').value || '').trim();
+      if(txt.length < 5){ toast('请至少填写五个字的反馈内容'); return; }
+      closeModal();
+      toast('反馈已收到，我们会尽快处理并回复');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 150;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos){ idx = i; }
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+</body>
+          </html>
